@@ -1,7 +1,7 @@
 {
   "name": "@crazygl/hero-crystal-logo-prism",
-  "version": "0.1.0",
-  "description": "Logo suspended inside a rotating 3D ray-marched crystal prism — per-channel IOR refraction, caustic floor, bloom on inner emission.",
+  "version": "0.1.1",
+  "description": "Logo Inside a Crystal — A slowly rotating crystal prism (3D ray-marched rounded cube) with your logo suspended inside as a glowing emissive mesh. Per-channel IOR refraction on the cube faces splits white light into… A customizable CrazyGL animated hero section — WebGL, React, drop-in.",
   "type": "module",
   "main": "./dist/index.js",
   "module": "./dist/index.js",
@@ -21,7 +21,7 @@
     "LICENSE"
   ],
   "dependencies": {
-    "@crazygl/core": "^0.1.0"
+    "@crazygl/core": "^0.1.1"
   },
   "peerDependencies": {
     "react": ">=18",
@@ -36,5 +36,34 @@
   },
   "publishConfig": {
     "access": "public"
+  },
+  "keywords": [
+    "crystal",
+    "prism",
+    "logo",
+    "refraction",
+    "chromatic-aberration",
+    "dispersion",
+    "raymarching",
+    "caustics",
+    "bloom",
+    "premium",
+    "crystal-logo-prism",
+    "crazygl",
+    "hero",
+    "hero-section",
+    "webgl",
+    "react",
+    "animation",
+    "ui",
+    "landing-page",
+    "interactive",
+    "frontend",
+    "component",
+    "canvas",
+    "three"
+  ],
+  "bugs": {
+    "url": "https://github.com/crazygl-com/hero-crystal-logo-prism/issues"
   }
 }
